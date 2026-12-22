@@ -1,0 +1,26 @@
+1. LAST LINK ONLY: Table 7 from the printed Tables 4 to 6 (no posting was read)
+PASS  64 ranks of Table 7: 56 equal, 8 inside a tie of the printed digits, 0 wrong 
+      tie: rank_widespread_use, Polymer Science: shared rank 13, printed 13
+      tie: rank_widespread_use, CRISPR: shared rank 15, printed 15
+      tie: rank_widespread_use, Nanotechnology: shared rank 13, printed 14
+      tie: rank_widespread_use, Quantum Computing: shared rank 15, printed 16
+      tie: rank_research_spread, Virtual Reality: shared rank 10, printed 10
+      tie: rank_research_spread, CRISPR: shared rank 10, printed 11
+      tie: rank_research_spread, RFID: shared rank 14, printed 14
+      tie: rank_research_spread, Quantum Computing: shared rank 14, printed 15
+
+2. Research share = research postings / postings, at the printed digit
+FAIL  Table 5, 2019: 15 of 16 lines Telecommunications: 1.55 against 1.6
+PASS  Table 5, 2010: 14 of 14 lines 
+PASS  Table 8b, 2019: 6 of 6 lines 
+PASS  Table 8b, 2010: 6 of 6 lines 
+
+3. The typed appendix tables
+PASS  Table A1.1, research + non-research = total: 21 lines
+PASS  Table A1.1 totals hold 2010 + 2019: 21 lines, all and research
+SKIPPED  the lines on Tables A2.1 to A2.4. NOT INCLUDED: the typed Tables A2.1 to A2.4 of the paper (postings by 20 two-digit sectors, all and research, 2010 and 2019; PDF pages 55 to 58 of the working paper). This part is skipped. To run it, type them into printed/a2_cells.csv (columns table, postings, year, technology, the 20 sector codes 11 to 92, pdf_page).
+
+4. Which reading of the Gini do the printed tables allow?
+SKIPPED  NOT INCLUDED: the typed Tables A2.1 to A2.4 of the paper (postings by 20 two-digit sectors, all and research, 2010 and 2019; PDF pages 55 to 58 of the working paper). This part is skipped. To run it, type them into printed/a2_cells.csv (columns table, postings, year, technology, the 20 sector codes 11 to 92, pdf_page). The results of an earlier run with them are in out/gini_floor.csv.
+
+1 failed

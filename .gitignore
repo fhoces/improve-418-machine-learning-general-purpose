@@ -1,0 +1,7 @@
+__pycache__/
+*.pdf
+*.zip
+*.xlsx
+improved/printed/a2_cells.csv
+improved/inputs/
+results/

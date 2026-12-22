@@ -1,0 +1,14 @@
+place	how	date	result
+DataCite (covers openICPSR, Mendeley Data, Zenodo, Harvard Dataverse, OSF and Figshare identifiers)	public API: each author's name; title words; deposits that name the article's DOI; publisher Mendeley Data with the three names	2026-12-22	no deposit for this paper; the authors' deposits are for other papers (for example openICPSR 117124, AI in health care, and 229061, AI adoption by hospitals)
+Zenodo	public API, two searches	2026-12-22	nothing of the authors
+OSF	public API: projects and registrations by title, users by name	2026-12-22	nothing
+GitHub	public API: repositories by names, by title and by subject; users by name	2026-12-22	nothing
+Harvard Dataverse, its own search	public API, five tries	2026-12-22	not looked at: the server timed out (504); its identifiers are covered by DataCite
+Goldfarb's own site, research page	script	2026-12-22	the article, with a link to the publisher only
+Goldfarb's faculty page, Rotman School	script	2026-12-22	the old address now leads to a general faculty directory; no page of Goldfarb found there
+Teodoridis's own site, research page and CV	script	2026-12-22	the article, with a link to the publisher only; no code or data
+Teodoridis's faculty page, USC Marshall	script	2026-12-22	no code or data for this paper
+A page of Taska	OpenAlex author search only	2026-12-22	not looked at: no address known
+NBER page of the working paper	script	2026-12-22	refused (403); the copy saved on 2026-11-17 holds no link to code or data
+Research Policy article and its supplementary files	Crossref and OpenAlex records; the publisher's page refused a script on 2026-11-18	2026-12-22	not looked at: refused; the public records name no data or supplement
+SSRN copy of the working paper	none	2026-12-22	not looked at, by rule

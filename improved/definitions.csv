@@ -1,0 +1,28 @@
+technology,in_table_7,field,string,pdf_page
+ML,yes,cluster,Machine Learning,44
+Business Intelligence,no,cluster,Business Intelligence,44
+Business Intelligence,no,cluster,Business Intelligence Software,44
+Big Data,no,cluster,Big Data,45
+Data Mining,no,cluster,Data Mining,45
+Data Science,no,cluster,Data Science,46
+NLP,no,cluster,Natural Language Processing (NLP),46
+Cloud Computing,yes,cluster,Cloud Computing,47
+Cloud Computing,yes,cluster,Cloud Solutions,47
+Cloud Computing,yes,cluster,Cloud Storage,47
+Telecommunications,yes,cluster,Telecommunications,47
+GIS,yes,cluster,Geographic Information System (GIS) Software,48
+Quantum Computing,yes,cluster,Quantum Computing,48
+Robotics,yes,cluster,Robotics,48
+Nanotechnology,yes,cluster,Nanotechnology,49
+Internet of Things,yes,cluster,Internet of Things (IoT),49
+CRISPR,yes,cluster,CRISPR,50
+CRISPR,yes,cluster,CRISPR-DM,50
+Virtual Reality,yes,cluster,Augmented Reality/Virtual Reality (AR/VR),50
+Virtual Reality,yes,skill,Augmented Reality (AR),50
+3D Printing,yes,cluster,3D Printing/Additive Manufacturing (AM),51
+Polymer Science,yes,skill,Polymer Science,51
+Blockchain,yes,skill,Blockchain,52
+Blockchain,yes,skill,Bitcoin,52
+Web 2.0,yes,skill,Web 2.0,52
+SOA,yes,skill,Service-Oriented Architecture (SOA),53
+RFID,yes,skill,Radio Frequency Identification (RFID),53

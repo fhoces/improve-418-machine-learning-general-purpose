@@ -1,0 +1,18 @@
+choice	options	chosen	why	where in the paper (PDF page)	to confirm
+Version	NBER working paper 29767, February 2022; Research Policy article, 2023	working paper	the only version read and scored; the publisher's page refuses a script	title page	yes
+What decides the level	Table 7, the ranking; Tables 1a and 2, the benchmark against patents	Table 7	the paper's conclusion on machine learning rests on it	p23 to 24	yes
+Match rule for a ranking	same order with swaps only where printed values tie; exact order	same order, printed ties may swap; values round to the printed digits or lie within 4 percent	default of the improvement. Four pairs tie: CRISPR and Quantum Computing, both 0.95 in Table 4, are one of them	Tables 4 and 6	yes
+Input of the Gini	posting counts by industry; share of the industry's own postings	counts (--gini-input counts)	default of the improvement, from p16. The printed tables rule it out together with empty industries kept over all 99 industries: see switches.md, item 1. Every run also writes the other readings	p16 against p13	yes: whether the default moves to shares
+Industries with no posting of the technology	kept at zero; left out	kept (--zeros keep)	default of the improvement; the paper calls zero values informative	p13	no
+List of industries	codes met in the data over the period; codes met in the year; a list in a file	codes met in the data (--industries observed)	the paper gives no list	p16	no
+Postings with no industry code	out of the Gini only; out of every measure; one more industry	out of the Gini only (--no-industry gini)	Table 4 totals are larger than the sector sums of Table A2.2 (ML 152,002 against 108,938; Table A2.2 is not in this repository)	not stated	no
+Research posting	four skill clusters; clusters or the word research in the title	four clusters	the paper rejects titles	p15	no
+2019	ten months as printed; scaled to a year	as printed	stated period; scaling would change no rank or share	p14	no
+Equal values in a ranking	share the best rank and are marked	share the best rank	not stated	Table 7	no
+Match of a skill name	exact; without letter case and with no space round a slash	the second	the paper prints the 3D printing name with and without spaces round the slash; names never met are listed in the log	page 51	no
+Repeated posting lines	first line kept; all kept	first kept for flagged postings; number written in the log	the paper says the vendor removes duplicates	p14	no
+Language	R; Python	Python	left open at the start	none	no
+The authors' code file of another paper (openICPSR 117124)	use its lines; do not	not used and not opened	it belongs to another paper; every definition needed is in this one	none	yes
+Small-sample factor of the Gini	off; n / (n - 1)	off	the paper prints no formula	not stated	no
+Codes read as no industry	blank, a few missing-value marks, 999 and 0; anything that does not start with three digits	all of these	the paper does not mention missing codes; the number of postings of each kind is written in the log	not stated	no
+Shares when an industry has no posting at all in the year	left out; zero	left out	a share of nothing is not defined; matters only with --gini-input shares	not stated	no

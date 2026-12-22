@@ -1,0 +1,81 @@
+technology,year,postings,postings_with_sector,printed_gini,lowest_possible_counts_zeros_in,lowest_found_counts_zeros_out,printed_below_lowest_zeros_in,printed_below_lowest_zeros_out
+ML,2010,all,5422,0.78,0.690,0.477,False,False
+3D Printing,2010,all,125,0.91,0.768,0.393,False,False
+Cloud Computing,2010,all,59001,0.68,0.758,0.577,True,False
+GIS,2010,all,15007,0.69,0.641,0.445,False,False
+Internet of Things,2010,all,1143,0.87,0.731,0.468,False,False
+Nanotechnology,2010,all,1013,0.9,0.799,0.557,False,False
+Polymer Science,2010,all,1255,0.87,0.741,0.420,False,False
+Quantum Computing,2010,all,89,0.93,0.866,0.563,False,False
+RFID,2010,all,1678,0.83,0.631,0.415,False,False
+Robotics,2010,all,14141,0.72,0.629,0.326,False,False
+SOA,2010,all,13711,0.66,0.741,0.576,True,False
+Telecommunications,2010,all,184901,0.56,0.705,0.498,True,False
+Virtual Reality,2010,all,369,0.83,0.784,0.583,False,False
+Web 2.0,2010,all,12038,0.71,0.743,0.569,True,False
+Business Intelligence,2010,all,150572,0.48,0.716,0.514,True,True
+Big Data,2010,all,6352,0.81,0.713,0.446,False,False
+Data Mining,2010,all,26255,0.57,0.667,0.429,True,False
+Data Science,2010,all,11342,0.66,0.696,0.494,True,False
+NLP,2010,all,3202,0.78,0.738,0.465,False,False
+ML,2019,all,108938,0.65,0.686,0.488,True,False
+3D Printing,2019,all,9885,0.75,0.702,0.422,False,False
+Blockchain,2019,all,11693,0.77,0.872,0.735,True,False
+Cloud Computing,2019,all,365867,0.62,0.735,0.549,True,False
+CRISPR,2019,all,2970,0.95,0.889,0.681,False,False
+GIS,2019,all,31478,0.74,0.712,0.461,False,False
+Internet of Things,2019,all,49357,0.76,0.728,0.559,False,False
+Nanotechnology,2019,all,908,0.9,0.849,0.684,False,False
+Polymer Science,2019,all,1387,0.9,0.731,0.438,False,False
+Quantum Computing,2019,all,6282,0.95,0.970,0.860,True,False
+RFID,2019,all,10169,0.79,0.690,0.423,False,False
+Robotics,2019,all,79938,0.57,0.608,0.363,True,False
+SOA,2019,all,16730,0.63,0.746,0.588,True,False
+Telecommunications,2019,all,285975,0.55,0.624,0.373,True,False
+Virtual Reality,2019,all,10434,0.85,0.661,0.434,False,False
+Web 2.0,2019,all,2226,0.83,0.818,0.608,False,False
+Business Intelligence,2019,all,243724,0.42,0.642,0.435,True,True
+Big Data,2019,all,167146,0.63,0.763,0.590,True,False
+Data Mining,2019,all,72997,0.49,0.660,0.446,True,False
+Data Science,2019,all,137684,0.56,0.684,0.477,True,False
+NLP,2019,all,29510,0.67,0.737,0.477,True,False
+ML,2010,research,851,0.86,0.705,0.403,False,False
+3D Printing,2010,research,20,0.98,0.878,0.383,False,False
+Cloud Computing,2010,research,666,0.87,0.799,0.589,False,False
+GIS,2010,research,385,0.88,0.666,0.437,False,False
+Internet of Things,2010,research,38,0.96,0.767,0.220,False,False
+Nanotechnology,2010,research,215,0.95,0.834,0.613,False,False
+Polymer Science,2010,research,430,0.91,0.742,0.346,False,False
+Quantum Computing,2010,research,11,0.99,0.972,0.424,False,False
+RFID,2010,research,56,0.95,0.840,0.508,False,False
+Robotics,2010,research,1631,0.81,0.789,0.538,False,False
+SOA,2010,research,130,0.96,0.826,0.517,False,False
+Telecommunications,2010,research,3487,0.67,0.740,0.498,True,False
+Virtual Reality,2010,research,36,0.96,0.872,0.396,False,False
+Web 2.0,2010,research,240,0.93,0.792,0.477,False,False
+Business Intelligence,2010,research,2793,0.69,0.702,0.488,True,False
+Big Data,2010,research,122,0.94,0.753,0.320,False,False
+Data Mining,2010,research,3465,0.84,0.705,0.492,False,False
+Data Science,2010,research,1895,0.86,0.708,0.500,False,False
+NLP,2010,research,161,0.94,0.812,0.364,False,False
+ML,2019,research,15225,0.6,0.680,0.459,True,False
+3D Printing,2019,research,1243,0.82,0.755,0.518,False,False
+Blockchain,2019,research,384,0.89,0.805,0.464,False,False
+Cloud Computing,2019,research,8025,0.63,0.720,0.502,True,False
+CRISPR,2019,research,2159,0.9,0.886,0.652,False,False
+GIS,2019,research,1323,0.83,0.765,0.543,False,False
+Internet of Things,2019,research,1405,0.72,0.685,0.492,False,False
+Nanotechnology,2019,research,377,0.94,0.860,0.616,False,False
+Polymer Science,2019,research,522,0.88,0.739,0.441,False,False
+Quantum Computing,2019,research,356,0.95,0.946,0.708,False,False
+RFID,2019,research,104,0.95,0.778,0.300,False,False
+Robotics,2019,research,5161,0.64,0.719,0.496,True,False
+SOA,2019,research,231,0.91,0.741,0.422,False,False
+Telecommunications,2019,research,4958,0.74,0.673,0.432,False,False
+Virtual Reality,2019,research,947,0.9,0.720,0.405,False,False
+Web 2.0,2019,research,113,0.98,0.970,0.550,False,False
+Business Intelligence,2019,research,8499,0.56,0.644,0.419,True,False
+Big Data,2019,research,9892,0.64,0.723,0.491,True,False
+Data Mining,2019,research,11309,0.51,0.717,0.511,True,False
+Data Science,2019,research,20433,0.55,0.665,0.442,True,False
+NLP,2019,research,3282,0.73,0.746,0.497,True,False
