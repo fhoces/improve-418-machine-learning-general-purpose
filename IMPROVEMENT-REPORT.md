@@ -5,8 +5,8 @@
 | Study | Could Machine Learning be a General Purpose Technology? A Comparison of Emerging Technologies Using Data from Online Job Postings |
 | Authors | Avi Goldfarb, Bledi Taska and Florenta Teodoridis, 2022 |
 | Version used | NBER Working Paper 29767, February 2022, https://www.nber.org/papers/w29767. The later article (Research Policy 52(1), 2023, https://doi.org/10.1016/j.respol.2022.104653) was not seen |
-| Census score before | 3 of 7: method described in detail; no code or data published |
-| Census score after | 4 of 7: code written by the census project from the paper, never run on the job postings; mark "our code" |
+| Census score before | 2 of 6: method described in detail; no code or data published |
+| Census score after | 3 of 6: code written by the census project from the paper, never run on the job postings; mark "our code" |
 | Date | 22 December 2026 |
 | Done by | Claude Opus 5.6 (claude-opus-5-6); plan by Claude Fable 5.2; second check on the same day by another Claude Opus 5.6 agent; under the census project's improvement protocol |
 | Cost | 4.45 dollars at API list prices: 2.91 for the searches, the code and its checks and 1.54 for the second check, both of 22 December |
